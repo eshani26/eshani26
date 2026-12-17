@@ -11,4 +11,4 @@ I'm a BSc (Hons) IT undergraduate at SLIIT and completed a six-month full-stack 
 Java, Python, JavaScript, TypeScript, PHP | React, Spring Boot, FastAPI, Node.js | PostgreSQL, MySQL, MongoDB | Playwright | Figma
 
 ## Contact
-[LinkedIn](https://www.linkedin.com/in/eshaniliyanage-b7012a352) | enethmini.2002@gmail.com
+[LinkedIn](https://www.linkedin.com/in/eshani-liyanage-b7012a352) | enethmini.2002@gmail.com
